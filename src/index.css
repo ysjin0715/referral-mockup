@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  --color-desk: #e9edf0;
+  --color-ink: #1c2530;
+  --color-graphite: #55616e;
+  --color-line: #cfd6dc;
+  /* 추천인의 서명과 가장 중요한 버튼에만 쓰는 파란 잉크 */
+  --color-pen: #1f3fbf;
+  --color-pen-wash: #eef2fd;
+}
+
+@layer base {
+  html { background: var(--color-desk); }
+  body { color: var(--color-ink); word-break: keep-all; overflow-wrap: anywhere; line-height: 1.6; }
+  button:not(:disabled), select { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-pen); outline-offset: 2px; }
+  h1:focus { outline: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
