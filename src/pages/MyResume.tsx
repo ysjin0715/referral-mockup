@@ -95,7 +95,7 @@ function AskPanel({ person, careerId }: { person: Person; careerId: string }) {
   const [open, setOpen] = useState(false)
   const [name, setName] = useState('')
   const asked = state.asked.filter((a) => a.personId === person.id && a.careerId === careerId)
-  const link = `${location.origin}/recommend/${person.id}?career=${careerId}`
+  const link = `${location.origin}${import.meta.env.BASE_URL}recommend/${person.id}?career=${careerId}`
 
   const copy = async () => {
     try {
